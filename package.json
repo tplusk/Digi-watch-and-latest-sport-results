@@ -1,0 +1,24 @@
+{
+  "name": "digi-watch-and-latest-sport-results",
+  "version": "1.0.0",
+  "description": "I'm planning to add mlb, nhl, nfl, and nba results.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tplusk/Digi-watch-and-latest-sport-results.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tplusk/Digi-watch-and-latest-sport-results/issues"
+  },
+  "homepage": "https://github.com/tplusk/Digi-watch-and-latest-sport-results#readme",
+  "devDependencies": {
+    "jest": "^30.1.1"
+  }
+}
