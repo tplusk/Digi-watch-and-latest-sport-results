@@ -8,7 +8,7 @@
 body {
   min-height: 100vh;
   background: linear-gradient(45deg, #1a1a1a, #2c3e50);
-  display: grid;
+  display: flexbox;
   justify-content: center;
   align-items: center;
 }
@@ -19,22 +19,25 @@ body {
   border-radius: 15px;
   backdrop-filter: blur(5px);
   box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
-}
-
-.clocktitle {
-  display: grid;
-  padding: 20px;
-  padding-top: 5px;
-  font-size: larger;
   font-family: Arial, Helvetica, sans-serif;
 }
 
+.clockTitle {
+  display: center;
+  padding: 10px;
+  padding-top: 5px;
+  font-size: larger;
+}
+
 .clock {
+  display: center;
   text-align: center;
-  color: #fff;
+  color: #b8afaf;
 }
 
 .time {
+  padding: 10px;
+  padding-top: 1px;
   font-size: 4rem;
   font-weight: bold;
   text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
@@ -43,16 +46,25 @@ body {
 
 .date {
   font-size: 1.2rem;
-  color: #ddd;
+  color: #b8afaf;
 }
 
-.results {
-  min-width: 50vw;
+section.results {
   display: flex;
-  justify-content: first baseline;
+  padding: 50px;
 }
 
-button:hover {
-  background-color: blue;
-  color: orange;
+button {
+  font-size: 2rem;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  background-size: auto;
+  background-color: rgb(78, 126, 175);
+}
+
+#myButton:hover {
+  background-color: rgb(124, 201, 124);
+  color: black;
+  border-radius: 15px;
+  border-top-left-radius: 20px;
 }
